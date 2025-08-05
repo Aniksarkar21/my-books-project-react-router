@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "bookName": "The Midnight Library",
+    "author": "Matt Haig",
+    "image": "https://placehold.co/150x200/cccccc/333333?text=Book+Cover+1",
+    "review": "A thought-provoking and emotionally resonant story about choices and parallel lives. Highly recommended for those who enjoy philosophical fiction.",
+    "totalPages": 304,
+    "rating": 4.5,
+    "category": "Fiction",
+    "tags": ["contemporary", "fantasy", "philosophical", "self-discovery"],
+    "publisher": "Viking",
+    "yearOfPublishing": 2020
+  },
+  {
+    "id": 2,
+    "bookName": "Project Hail Mary",
+    "author": "Andy Weir",
+    "image": "https://placehold.co/150x200/cccccc/333333?text=Book+Cover+2",
+    "review": "An incredibly fun and engaging sci-fi adventure with a brilliant protagonist and clever problem-solving. Couldn't put it down!",
+    "totalPages": 496,
+    "rating": 4.8,
+    "category": "Science Fiction",
+    "tags": ["space", "adventure", "humor", "first contact"],
+    "publisher": "Ballantine Books",
+    "yearOfPublishing": 2021
+  },
+  {
+    "id": 3,
+    "bookName": "Atomic Habits",
+    "author": "James Clear",
+    "image": "https://placehold.co/150x200/cccccc/333333?text=Book+Cover+3",
+    "review": "A practical and insightful guide to building good habits and breaking bad ones. Essential reading for personal development.",
+    "totalPages": 320,
+    "rating": 4.7,
+    "category": "Self-Help",
+    "tags": ["productivity", "personal development", "habits", "non-fiction"],
+    "publisher": "Avery",
+    "yearOfPublishing": 2018
+  },
+  {
+    "id": 4,
+    "bookName": "The Guest List",
+    "author": "Lucy Fokley",
+    "image": "https://placehold.co/150x200/cccccc/333333?text=Book+Cover+4",
+    "review": "A gripping and suspenseful whodunit set on a remote island. Full of twists and turns that keep you guessing until the end.",
+    "totalPages": 320,
+    "rating": 4.0,
+    "category": "Thriller",
+    "tags": ["mystery", "suspense", "whodunit", "island"],
+    "publisher": "William Morrow",
+    "yearOfPublishing": 2020
+  },
+  {
+    "id": 5,
+    "bookName": "Where the Crawdads Sing",
+    "author": "Delia Owens",
+    "image": "https://placehold.co/150x200/cccccc/333333?text=Book+Cover+5",
+    "review": "A beautifully written story blending natural history, coming-of-age, and a murder mystery. Evocative and moving.",
+    "totalPages": 384,
+    "rating": 4.6,
+    "category": "Literary Fiction",
+    "tags": ["mystery", "nature", "coming-of-age", "southern gothic"],
+    "publisher": "G.P. Putnam's Sons",
+    "yearOfPublishing": 2018
+  },
+  {
+    "id": 6,
+    "bookName": "Circe",
+    "author": "Madeline Miller",
+    "image": "https://placehold.co/150x200/cccccc/333333?text=Book+Cover+6",
+    "review": "A masterful retelling of Greek mythology from a female perspective. Circe's journey is captivating and empowering.",
+    "totalPages": 393,
+    "rating": 4.7,
+    "category": "Fantasy",
+    "tags": ["mythology", "historical fiction", "feminist", "epic"],
+    "publisher": "Little, Brown and Company",
+    "yearOfPublishing": 2018
+  }
+
+]
