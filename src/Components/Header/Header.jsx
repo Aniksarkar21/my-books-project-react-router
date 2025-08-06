@@ -4,7 +4,7 @@ const Header = () => {
 
     const links = <>
     <li><NavLink to="/">Home</NavLink></li>
-    <li><NavLink to="/listedBooks">ListedBooks</NavLink></li>
+    <li><NavLink to="/listedBook">ListedBooks</NavLink></li>
     <li><NavLink to="/pages">Pages to Read</NavLink></li>
 
     </>

@@ -10,9 +10,7 @@ const Book = ({ book }) => {
         <Link to={`/book/${id}`}>
                 <div className="card bg-base-100 w-96 shadow-sm">
             <figure>
-                <img
-                    src={book.image}
-                    alt="Shoes" />
+                <img className="w-100" src={book.image}alt="Shoes" />
             </figure>
 
             <div className="card-body">
